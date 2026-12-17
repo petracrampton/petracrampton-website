@@ -234,6 +234,21 @@ footer .small{color:rgba(255,255,255,.55);font-size:13px}
   .story .wrap>div:first-child{position:static}
 }
 
+/* phone: swipe rows + read more */
+.swipe-hint,.more-btn{display:none}
+@media (max-width:860px){
+  .story-row,.quote-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-left:-24px;margin-right:-24px;padding:0 24px 6px;scroll-padding:0 24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .story-row::-webkit-scrollbar,.quote-row::-webkit-scrollbar{display:none}
+  .story-row>*,.quote-row>*{flex:0 0 84%;scroll-snap-align:start}
+  .story-row{margin-top:20px}
+  .quote-row{margin-top:20px}
+  .swipe-hint{display:block;margin:14px 0 0;font-size:13px;letter-spacing:.08em;color:rgba(255,255,255,.6)}
+  .js [data-more]:not(.open) .more{display:none}
+  .more-btn{display:inline-block;background:none;border:0;border-bottom:1px solid var(--gold);padding:0 0 1px;margin:12px 0 0;font:inherit;font-size:14px;font-weight:500;color:var(--navy);cursor:pointer}
+  p>.more-btn{margin:0 0 0 6px}
+  .story .more-btn{margin-top:20px}
+}
+
 /* privacy page */
 .legal{padding:56px 0 96px}
 .legal p{max-width:68ch}
